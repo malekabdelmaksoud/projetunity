@@ -4,5 +4,17 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/ARCharacterWorld.unity
+    guid: cac9177beefe0a54c86c70615156ac9a
+  - enabled: 1
+    path: Assets/Scenes/ARScene_Animals.unity
+    guid: 029f1f10e71380c449758f00cc9b4fba
+  - enabled: 1
+    path: Assets/Scenes/ARScene_SciFi.unity
+    guid: 72a58d0265f7af34ba4e9ec41cc5c858
+  - enabled: 1
+    path: Assets/Scenes/ARScene_Showcase.unity
+    guid: 723a7475f85568741998ddc6278b22ea
   m_configObjects: {}
