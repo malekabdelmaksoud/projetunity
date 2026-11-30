@@ -338,12 +338,12 @@ namespace ARAdventure.Editor
             vlg.childForceExpandHeight = true;
             vlg.childForceExpandWidth = true;
 
-            CreateStyledButton(btnCol.transform, "PLAY", new Color(0.14f, 0.72f, 0.45f), () => ctrl.OpenPlayModeModal());
-            CreateStyledButton(btnCol.transform, "SELECT WORLD", new Color(0.16f, 0.48f, 0.84f), () => ctrl.OpenWorldSelect());
-            CreateStyledButton(btnCol.transform, "SELECT CHARACTER", new Color(0.16f, 0.48f, 0.84f), () => ctrl.OpenCharacterSelect());
-            CreateStyledButton(btnCol.transform, "HOW TO PLAY", new Color(0.22f, 0.28f, 0.40f), () => ctrl.OpenHowToPlay());
-            CreateStyledButton(btnCol.transform, "SETTINGS", new Color(0.22f, 0.28f, 0.40f), () => ctrl.OpenSettings());
-            CreateStyledButton(btnCol.transform, "EXIT", new Color(0.68f, 0.20f, 0.24f), () => ctrl.ExitGame());
+            CreateStyledButton(btnCol.transform, "PLAY", new Color(0.14f, 0.72f, 0.45f), SimpleButtonAction.ActionType.OpenPlayModeModal);
+            CreateStyledButton(btnCol.transform, "SELECT WORLD", new Color(0.16f, 0.48f, 0.84f), SimpleButtonAction.ActionType.OpenWorldSelect);
+            CreateStyledButton(btnCol.transform, "SELECT CHARACTER", new Color(0.16f, 0.48f, 0.84f), SimpleButtonAction.ActionType.OpenCharacterSelect);
+            CreateStyledButton(btnCol.transform, "HOW TO PLAY", new Color(0.22f, 0.28f, 0.40f), SimpleButtonAction.ActionType.OpenHowToPlay);
+            CreateStyledButton(btnCol.transform, "SETTINGS", new Color(0.22f, 0.28f, 0.40f), SimpleButtonAction.ActionType.OpenSettings);
+            CreateStyledButton(btnCol.transform, "EXIT", new Color(0.68f, 0.20f, 0.24f), SimpleButtonAction.ActionType.ExitGame);
 
             // 2. PLAY MODE MODAL
             var playModal = CreatePanel(canvasGo.transform, "PlayModeModal", new Color(0.03f, 0.05f, 0.09f, 0.86f));
@@ -355,13 +355,13 @@ namespace ARAdventure.Editor
             mTitle.fontStyle = FontStyles.Bold;
             SetRect(mTitle.rectTransform, new Vector2(0.05f, 0.78f), new Vector2(0.95f, 0.93f));
 
-            var arBtn = CreateStyledButton(modalCard.transform, "AR MODE (WEBCAM + VUFORIA)\n<size=15>Use your webcam & printed Image Target</size>", new Color(0.14f, 0.68f, 0.48f), () => ctrl.LaunchARMode());
+            var arBtn = CreateStyledButton(modalCard.transform, "AR MODE (WEBCAM + VUFORIA)\n<size=15>Use your webcam & printed Image Target</size>", new Color(0.14f, 0.68f, 0.48f), SimpleButtonAction.ActionType.LaunchARMode);
             SetRect(arBtn.GetComponent<RectTransform>(), new Vector2(0.10f, 0.50f), new Vector2(0.90f, 0.73f));
 
-            var deskBtn = CreateStyledButton(modalCard.transform, "DESKTOP SIMULATION MODE\n<size=15>Play & test directly on PC without webcam</size>", new Color(0.18f, 0.52f, 0.88f), () => ctrl.LaunchDesktopSimulation());
+            var deskBtn = CreateStyledButton(modalCard.transform, "DESKTOP SIMULATION MODE\n<size=15>Play & test directly on PC without webcam</size>", new Color(0.18f, 0.52f, 0.88f), SimpleButtonAction.ActionType.LaunchDesktopSimulation);
             SetRect(deskBtn.GetComponent<RectTransform>(), new Vector2(0.10f, 0.23f), new Vector2(0.90f, 0.46f));
 
-            var cancelBtn = CreateStyledButton(modalCard.transform, "CANCEL", new Color(0.32f, 0.35f, 0.42f), () => ctrl.ClosePlayModeModal());
+            var cancelBtn = CreateStyledButton(modalCard.transform, "CANCEL", new Color(0.32f, 0.35f, 0.42f), SimpleButtonAction.ActionType.ClosePlayModeModal);
             SetRect(cancelBtn.GetComponent<RectTransform>(), new Vector2(0.32f, 0.06f), new Vector2(0.68f, 0.17f));
 
             // 3. WORLD SELECT PANEL
@@ -390,7 +390,7 @@ namespace ARAdventure.Editor
             grid.childAlignment = TextAnchor.UpperCenter;
             wMgr.cardsContainer = wGridGo.transform;
 
-            var wBack = CreateStyledButton(worldPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), () => ctrl.ShowHome());
+            var wBack = CreateStyledButton(worldPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), SimpleButtonAction.ActionType.ShowHome);
             SetRect(wBack.GetComponent<RectTransform>(), new Vector2(0.04f, 0.03f), new Vector2(0.22f, 0.10f));
 
             // 4. CHARACTER SELECT PANEL
@@ -454,7 +454,7 @@ namespace ARAdventure.Editor
             cMgr.charTargetPreviewImage = tPreviewGo.GetComponent<Image>();
             cMgr.charTargetPreviewImage.preserveAspect = true;
 
-            var selCharBtn = CreateStyledButton(infoCard.transform, "SELECT CHARACTER", new Color(0.16f, 0.52f, 0.88f), () => cMgr.ConfirmSelectCharacter());
+            var selCharBtn = CreateStyledButton(infoCard.transform, "SELECT CHARACTER", new Color(0.16f, 0.52f, 0.88f), SimpleButtonAction.ActionType.SelectCurrentCharacter);
             SetRect(selCharBtn.GetComponent<RectTransform>(), new Vector2(0.06f, 0.04f), new Vector2(0.94f, 0.15f));
             cMgr.selectCharacterButton = selCharBtn;
             cMgr.selectButtonText = selCharBtn.GetComponentInChildren<TMP_Text>();
@@ -470,14 +470,14 @@ namespace ARAdventure.Editor
             ahlg.childForceExpandWidth = true;
             ahlg.childForceExpandHeight = true;
 
-            CreateStyledButton(animRow.transform, "< ROT", new Color(0.2f, 0.25f, 0.35f), () => cMgr.RotatePreviewLeft());
-            CreateStyledButton(animRow.transform, "ROT >", new Color(0.2f, 0.25f, 0.35f), () => cMgr.RotatePreviewRight());
-            CreateStyledButton(animRow.transform, "IDLE", new Color(0.18f, 0.42f, 0.65f), () => cMgr.PreviewIdle());
-            CreateStyledButton(animRow.transform, "WALK", new Color(0.18f, 0.42f, 0.65f), () => cMgr.PreviewWalk());
-            CreateStyledButton(animRow.transform, "RUN", new Color(0.18f, 0.42f, 0.65f), () => cMgr.PreviewRun());
-            CreateStyledButton(animRow.transform, "JUMP", new Color(0.18f, 0.42f, 0.65f), () => cMgr.PreviewJump());
+            CreateStyledButton(animRow.transform, "< ROT", new Color(0.2f, 0.25f, 0.35f), SimpleButtonAction.ActionType.RotatePreviewLeft);
+            CreateStyledButton(animRow.transform, "ROT >", new Color(0.2f, 0.25f, 0.35f), SimpleButtonAction.ActionType.RotatePreviewRight);
+            CreateStyledButton(animRow.transform, "IDLE", new Color(0.18f, 0.42f, 0.65f), SimpleButtonAction.ActionType.PreviewIdle);
+            CreateStyledButton(animRow.transform, "WALK", new Color(0.18f, 0.42f, 0.65f), SimpleButtonAction.ActionType.PreviewWalk);
+            CreateStyledButton(animRow.transform, "RUN", new Color(0.18f, 0.42f, 0.65f), SimpleButtonAction.ActionType.PreviewRun);
+            CreateStyledButton(animRow.transform, "JUMP", new Color(0.18f, 0.42f, 0.65f), SimpleButtonAction.ActionType.PreviewJump);
 
-            var cBack = CreateStyledButton(charPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), () => ctrl.ShowHome());
+            var cBack = CreateStyledButton(charPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), SimpleButtonAction.ActionType.ShowHome);
             SetRect(cBack.GetComponent<RectTransform>(), new Vector2(0.03f, 0.03f), new Vector2(0.22f, 0.10f));
 
             // 5. HOW TO PLAY PANEL
@@ -502,7 +502,7 @@ namespace ARAdventure.Editor
             var hText = CreateTMP(htpPanel.transform, "Body", htpBody, 22, TextAlignmentOptions.TopLeft, new Color(0.88f, 0.92f, 0.98f));
             SetRect(hText.rectTransform, new Vector2(0.06f, 0.16f), new Vector2(0.94f, 0.83f));
 
-            var hBack = CreateStyledButton(htpPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), () => ctrl.ShowHome());
+            var hBack = CreateStyledButton(htpPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), SimpleButtonAction.ActionType.ShowHome);
             SetRect(hBack.GetComponent<RectTransform>(), new Vector2(0.06f, 0.04f), new Vector2(0.24f, 0.11f));
 
             // 6. SETTINGS PANEL
@@ -518,7 +518,7 @@ namespace ARAdventure.Editor
             ctrl.muteToggle = CreateLabeledToggle(setPanel.transform, "Mute All Audio", 0.36f);
             ctrl.anyTargetToggle = CreateLabeledToggle(setPanel.transform, "AR: Allow Any Printed Target (Recommended)", 0.27f);
 
-            var sBack = CreateStyledButton(setPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), () => ctrl.ShowHome());
+            var sBack = CreateStyledButton(setPanel.transform, "BACK TO MENU", new Color(0.25f, 0.30f, 0.40f), SimpleButtonAction.ActionType.ShowHome);
             SetRect(sBack.GetComponent<RectTransform>(), new Vector2(0.06f, 0.04f), new Vector2(0.24f, 0.11f));
 
             EditorSceneManager.SaveScene(scene, "Assets/Scenes/MainMenu.unity");
@@ -615,7 +615,7 @@ namespace ARAdventure.Editor
             uiMgr.modeBadgeText = CreateTMP(topBar.transform, "ModeBadge", "MODE", 14, TextAlignmentOptions.MidlineRight, new Color(0.65f, 0.85f, 1f));
             SetRect(uiMgr.modeBadgeText.rectTransform, new Vector2(0.71f, 0.55f), new Vector2(0.89f, 0.92f));
 
-            var pauseBtn = CreateStyledButton(topBar.transform, "PAUSE", new Color(0.22f, 0.30f, 0.44f), () => uiMgr.OnPauseClicked());
+            var pauseBtn = CreateStyledButton(topBar.transform, "PAUSE", new Color(0.22f, 0.30f, 0.44f), SimpleButtonAction.ActionType.PauseGame);
             SetRect(pauseBtn.GetComponent<RectTransform>(), new Vector2(0.90f, 0.14f), new Vector2(0.985f, 0.86f));
 
             // Racing HUD
@@ -669,11 +669,11 @@ namespace ARAdventure.Editor
             pvlg.childForceExpandHeight = true;
             pvlg.childForceExpandWidth = true;
 
-            CreateStyledButton(pCol.transform, "RESUME", new Color(0.14f, 0.72f, 0.45f), () => uiMgr.OnResumeClicked());
-            CreateStyledButton(pCol.transform, "RESTART", new Color(0.18f, 0.52f, 0.88f), () => uiMgr.OnRestartClicked());
-            var muteBtn = CreateStyledButton(pCol.transform, "SOUND: ON", new Color(0.25f, 0.34f, 0.48f), () => uiMgr.OnMuteClicked());
+            CreateStyledButton(pCol.transform, "RESUME", new Color(0.14f, 0.72f, 0.45f), SimpleButtonAction.ActionType.ResumeGame);
+            CreateStyledButton(pCol.transform, "RESTART", new Color(0.18f, 0.52f, 0.88f), SimpleButtonAction.ActionType.RestartGame);
+            var muteBtn = CreateStyledButton(pCol.transform, "SOUND: ON", new Color(0.25f, 0.34f, 0.48f), SimpleButtonAction.ActionType.ToggleMute);
             uiMgr.muteButtonText = muteBtn.GetComponentInChildren<TMP_Text>();
-            CreateStyledButton(pCol.transform, "MAIN MENU", new Color(0.68f, 0.22f, 0.26f), () => uiMgr.OnMainMenuClicked());
+            CreateStyledButton(pCol.transform, "MAIN MENU", new Color(0.68f, 0.22f, 0.26f), SimpleButtonAction.ActionType.ReturnToMainMenu);
 
             // Victory Modal
             var vicModal = CreatePanel(canvasGo.transform, "VictoryModal", new Color(0.03f, 0.06f, 0.10f, 0.88f));
@@ -688,10 +688,10 @@ namespace ARAdventure.Editor
             uiMgr.victorySummaryText = CreateTMP(vCard.transform, "Summary", "", 22, TextAlignmentOptions.Center, Color.white);
             SetRect(uiMgr.victorySummaryText.rectTransform, new Vector2(0.08f, 0.36f), new Vector2(0.92f, 0.74f));
 
-            var vPlayAgain = CreateStyledButton(vCard.transform, "PLAY AGAIN", new Color(0.14f, 0.72f, 0.45f), () => uiMgr.OnRestartClicked());
+            var vPlayAgain = CreateStyledButton(vCard.transform, "PLAY AGAIN", new Color(0.14f, 0.72f, 0.45f), SimpleButtonAction.ActionType.RestartGame);
             SetRect(vPlayAgain.GetComponent<RectTransform>(), new Vector2(0.10f, 0.12f), new Vector2(0.48f, 0.28f));
 
-            var vMenu = CreateStyledButton(vCard.transform, "MAIN MENU", new Color(0.18f, 0.52f, 0.88f), () => uiMgr.OnMainMenuClicked());
+            var vMenu = CreateStyledButton(vCard.transform, "MAIN MENU", new Color(0.18f, 0.52f, 0.88f), SimpleButtonAction.ActionType.ReturnToMainMenu);
             SetRect(vMenu.GetComponent<RectTransform>(), new Vector2(0.52f, 0.12f), new Vector2(0.90f, 0.28f));
 
             EditorSceneManager.SaveScene(playScene, "Assets/Scenes/ARAdventurePlay.unity");
@@ -748,14 +748,15 @@ namespace ARAdventure.Editor
             return tmp;
         }
 
-        private static Button CreateStyledButton(Transform parent, string label, Color bgColor, UnityEngine.Events.UnityAction onClick)
+        private static Button CreateStyledButton(Transform parent, string label, Color bgColor, SimpleButtonAction.ActionType actionType)
         {
-            var go = new GameObject("Btn_" + label.Split('\n')[0], typeof(RectTransform), typeof(Image), typeof(Button), typeof(UIButtonEffects));
+            var go = new GameObject("Btn_" + label.Split('\n')[0], typeof(RectTransform), typeof(Image), typeof(Button), typeof(UIButtonEffects), typeof(SimpleButtonAction));
             go.transform.SetParent(parent, false);
             var img = go.GetComponent<Image>();
             img.color = bgColor;
             var btn = go.GetComponent<Button>();
-            UnityEditor.Events.UnityEventTools.AddPersistentListener(btn.onClick, onClick);
+            var sba = go.GetComponent<SimpleButtonAction>();
+            sba.action = actionType;
 
             var txt = CreateTMP(go.transform, "Text", label, 20, TextAlignmentOptions.Center, Color.white);
             txt.fontStyle = FontStyles.Bold;

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43729efc32de2beffecdb1aa4480884, type: 3}
+  m_Name: Char_Zombie
+  m_EditorClassIdentifier: 
+  characterId: Zombie
+  displayName: Undead Walker
+  description: Creepy graveyard dweller roaming the dark cemetery.
+  category: 3
+  defaultWorld: 4
+  modelPrefab: {fileID: 8128668236925612103, guid: f1b5654e5ad0b7d4eb320ba1599cd268, type: 3}
+  animatorController: {fileID: 9100000, guid: 1f454044fe42c4645a231e4cbbeb366f, type: 2}
+  characterAudio: {fileID: 8300000, guid: 87b78461bf7fa11439519835f43522fd, type: 3}
+  targetPreviewSprite: {fileID: 0}
+  vuforiaTargetName: RiggedFigure
+  printedTargetLabel: Target_08_Zombie
+  modelScale: 0.12
+  modelYawOffset: 0
+  childXRotation: 0
+  spawnHeightOffset: 0.02
+  movementStyle: 0
+  walkSpeed: 0.28
+  runSpeed: 0.55
+  acceleration: 3.2
+  jumpHeight: 0.18
+  gravity: -2.2
+  rotationSpeed: 10

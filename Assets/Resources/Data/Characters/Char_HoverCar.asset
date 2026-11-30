@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43729efc32de2beffecdb1aa4480884, type: 3}
+  m_Name: Char_HoverCar
+  m_EditorClassIdentifier: 
+  characterId: HoverCar
+  displayName: Phoenix 455 '71
+  description: Muscle race car tuned for high-speed circuit runs.
+  category: 1
+  defaultWorld: 3
+  modelPrefab: {fileID: -6689036041284674117, guid: 940e4f5d2a6d7d14dafcb11064c528f9, type: 3}
+  animatorController: {fileID: 0}
+  characterAudio: {fileID: 8300000, guid: 3aa953080839dff49975695086f98b01, type: 3}
+  targetPreviewSprite: {fileID: 0}
+  vuforiaTargetName: Knight
+  printedTargetLabel: Target_06_HoverCar
+  modelScale: 0.12
+  modelYawOffset: 0
+  childXRotation: -90
+  spawnHeightOffset: 0.025
+  movementStyle: 2
+  walkSpeed: 0.52
+  runSpeed: 0.92
+  acceleration: 3.2
+  jumpHeight: 0.18
+  gravity: -2.2
+  rotationSpeed: 10

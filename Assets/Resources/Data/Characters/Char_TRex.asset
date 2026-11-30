@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43729efc32de2beffecdb1aa4480884, type: 3}
+  m_Name: Char_TRex
+  m_EditorClassIdentifier: 
+  characterId: TRex
+  displayName: T-Rex
+  description: Prehistoric apex predator shaking the forest floor.
+  category: 0
+  defaultWorld: 5
+  modelPrefab: {fileID: 8128668236925612103, guid: a6ddc9e15adaead43b733b1aba231024, type: 3}
+  animatorController: {fileID: 9100000, guid: f95051514f04b264aae324d7cdb2a26b, type: 2}
+  characterAudio: {fileID: 8300000, guid: 2867b9e1023177f468f252db883ac6eb, type: 3}
+  targetPreviewSprite: {fileID: 0}
+  vuforiaTargetName: Horse
+  printedTargetLabel: Target_09_TRex
+  modelScale: 0.12
+  modelYawOffset: 0
+  childXRotation: 0
+  spawnHeightOffset: 0.02
+  movementStyle: 0
+  walkSpeed: 0.36
+  runSpeed: 0.72
+  acceleration: 3.2
+  jumpHeight: 0.18
+  gravity: -2.2
+  rotationSpeed: 10

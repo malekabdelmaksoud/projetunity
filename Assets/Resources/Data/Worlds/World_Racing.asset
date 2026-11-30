@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48bc3b950b77f582f0eea6bf3500d4d1, type: 3}
+  m_Name: World_Racing
+  m_EditorClassIdentifier: 
+  worldId: Racing
+  worldName: RACING WORLD
+  description: Hit the asphalt circuit! Accelerate, drift through checkpoints, and
+    complete 3 laps.
+  worldType: 3
+  accentColor: {r: 0.22, g: 0.78, b: 1, a: 1}
+  environmentPrefab: {fileID: 919132149155446097, guid: 1b74fa89f032d244ca557c5a7af986ab, type: 3}
+  previewSprite: {fileID: 21300000, guid: 3a6ca8dadcbc6764a9e71d7dc14ae8bd, type: 3}
+  environmentScale: {x: 1, y: 1, z: 1}
+  environmentOffset: {x: 0, y: -0.02, z: 0}
+  skyColor: {r: 0.08, g: 0.1, b: 0.16, a: 1}
+  fogColor: {r: 0.08, g: 0.1, b: 0.16, a: 1}
+  fogDensity: 0.01
+  ambientLightColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  directionalLightColor: {r: 1, g: 1, b: 1, a: 1}
+  lightIntensity: 1.25
+  objectiveType: 2
+  objectiveTitle: Complete 3 Laps
+  objectiveDescription: Hit the asphalt circuit! Accelerate, drift through checkpoints,
+    and complete 3 laps.
+  targetCollectibleCount: 6
+  totalLaps: 3
+  arenaRadius: 0.56

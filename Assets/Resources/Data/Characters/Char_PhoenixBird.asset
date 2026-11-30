@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43729efc32de2beffecdb1aa4480884, type: 3}
+  m_Name: Char_PhoenixBird
+  m_EditorClassIdentifier: 
+  characterId: PhoenixBird
+  displayName: Phoenix Bird
+  description: Radiant mythical firebird born from volcano flames.
+  category: 2
+  defaultWorld: 2
+  modelPrefab: {fileID: 8128668236925612103, guid: f99bded57fb29284098c9bf3e6648b9f, type: 3}
+  animatorController: {fileID: 9100000, guid: 6d1a9b746d52b4948b88fadf4756cf5f, type: 2}
+  characterAudio: {fileID: 8300000, guid: 087feffb32351bc4a87856d1303c9353, type: 3}
+  targetPreviewSprite: {fileID: 0}
+  vuforiaTargetName: Stork
+  printedTargetLabel: Target_12_PhoenixBird
+  modelScale: 0.12
+  modelYawOffset: 0
+  childXRotation: 0
+  spawnHeightOffset: 0.18
+  movementStyle: 3
+  walkSpeed: 0.44
+  runSpeed: 0.88
+  acceleration: 3.2
+  jumpHeight: 0.18
+  gravity: -2.2
+  rotationSpeed: 10

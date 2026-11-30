@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43729efc32de2beffecdb1aa4480884, type: 3}
+  m_Name: Char_Crocodile
+  m_EditorClassIdentifier: 
+  characterId: Crocodile
+  displayName: Crocodile
+  description: Armored swamp predator built for murky waters.
+  category: 0
+  defaultWorld: 1
+  modelPrefab: {fileID: 8128668236925612103, guid: 9afb5900ddd6e2f48b72958af59571be, type: 3}
+  animatorController: {fileID: 9100000, guid: db9b6477de29d2f4c9047f95bfd0e211, type: 2}
+  characterAudio: {fileID: 8300000, guid: 74f0c29ca235603459d66e1d5d94d6ff, type: 3}
+  targetPreviewSprite: {fileID: 0}
+  vuforiaTargetName: Michelle
+  printedTargetLabel: Target_02_Crocodile
+  modelScale: 0.12
+  modelYawOffset: 0
+  childXRotation: 0
+  spawnHeightOffset: 0.02
+  movementStyle: 0
+  walkSpeed: 0.32
+  runSpeed: 0.64
+  acceleration: 3.2
+  jumpHeight: 0.18
+  gravity: -2.2
+  rotationSpeed: 10

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48bc3b950b77f582f0eea6bf3500d4d1, type: 3}
+  m_Name: World_Volcano
+  m_EditorClassIdentifier: 
+  worldId: Volcano
+  worldName: VOLCANO WORLD
+  description: Survive the erupting caldera, leap over magma hazards, and gather
+    fire crystals.
+  worldType: 2
+  accentColor: {r: 1, g: 0.45, b: 0.12, a: 1}
+  environmentPrefab: {fileID: -6689036041284674117, guid: a91a9a8587790d94fa98f68f6919e525, type: 3}
+  previewSprite: {fileID: 21300000, guid: 644d735fa45562949a0ec5bae84f5dba, type: 3}
+  environmentScale: {x: 1, y: 1, z: 1}
+  environmentOffset: {x: 0, y: -0.02, z: 0}
+  skyColor: {r: 0.18, g: 0.06, b: 0.04, a: 1}
+  fogColor: {r: 0.18, g: 0.06, b: 0.04, a: 1}
+  fogDensity: 0.025
+  ambientLightColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  directionalLightColor: {r: 1, g: 1, b: 1, a: 1}
+  lightIntensity: 1.25
+  objectiveType: 1
+  objectiveTitle: Gather Fire Crystals
+  objectiveDescription: Survive the erupting caldera, leap over magma hazards, and
+    gather fire crystals.
+  targetCollectibleCount: 5
+  totalLaps: 3
+  arenaRadius: 0.48

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43729efc32de2beffecdb1aa4480884, type: 3}
+  m_Name: Char_SportCar
+  m_EditorClassIdentifier: 
+  characterId: SportCar
+  displayName: McLaren F1 1993
+  description: Legendary supercar with blistering acceleration.
+  category: 1
+  defaultWorld: 3
+  modelPrefab: {fileID: -6689036041284674117, guid: aeb2099c47f114144af22e33e4fd6a53, type: 3}
+  animatorController: {fileID: 9100000, guid: 1698ec99557b6f040ae1228047813c8d, type: 2}
+  characterAudio: {fileID: 8300000, guid: 90632f3cd31a4c64f9ccd894613da1fb, type: 3}
+  targetPreviewSprite: {fileID: 0}
+  vuforiaTargetName: Robot
+  printedTargetLabel: Target_07_SportCar
+  modelScale: 0.12
+  modelYawOffset: 0
+  childXRotation: 0
+  spawnHeightOffset: 0.02
+  movementStyle: 1
+  walkSpeed: 0.58
+  runSpeed: 1.05
+  acceleration: 3.2
+  jumpHeight: 0.18
+  gravity: -2.2
+  rotationSpeed: 10

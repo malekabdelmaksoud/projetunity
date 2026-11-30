@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f199b6b829d315142b66554aba00d32e
+  - enabled: 1
+    path: Assets/Scenes/ARAdventurePlay.unity
+    guid: e23eb5a264ea6524cb5498edc1001a04
+  - enabled: 1
     path: Assets/Scenes/ARCharacterWorld.unity
     guid: cac9177beefe0a54c86c70615156ac9a
   - enabled: 1
