@@ -25,7 +25,7 @@ MonoBehaviour:
   printedTargetLabel: Target_03_Dragon
   modelScale: 0.12
   modelYawOffset: 0
-  childXRotation: -90
+  childXRotation: 0
   spawnHeightOffset: 0.18
   movementStyle: 3
   walkSpeed: 0.42
@@ -34,3 +34,4 @@ MonoBehaviour:
   jumpHeight: 0.18
   gravity: -2.2
   rotationSpeed: 10
+

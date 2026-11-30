@@ -7,7 +7,8 @@ namespace ARAdventure
         private CharacterData _data;
         private CharacterAnimationController _animCtrl;
         private Transform _arenaRoot;
-        private Transform _visualChild;
+        private Transform _visualChild;    // The visualModel root (Sketchfab_model)
+        private Transform _innerChild;     // child(0) inside visualModel - for banking rotation
 
         private float _arenaRadius = 0.5f;
         private float _baseY;
@@ -29,6 +30,9 @@ namespace ARAdventure
             _arenaRoot = arenaRoot;
             _arenaRadius = Mathf.Max(0.2f, arenaRadius);
             _visualChild = visualModel != null ? visualModel.transform : null;
+            // Cache the inner child (child(0)) for banking tilt — this is where childXRotation lives
+            _innerChild = (_visualChild != null && _visualChild.childCount > 0)
+                ? _visualChild.GetChild(0) : _visualChild;
 
             _animCtrl = gameObject.GetComponent<CharacterAnimationController>();
             if (_animCtrl == null) _animCtrl = gameObject.AddComponent<CharacterAnimationController>();
@@ -122,13 +126,13 @@ namespace ARAdventure
             pos.y = _baseY + _offsetY;
             transform.localPosition = pos;
 
-            // Banking visual tilt
-            if (_visualChild != null && _data != null &&
+            // Banking visual tilt — apply to inner child (child(0)) which should stay at identity normally
+            if (_innerChild != null && _data != null &&
                 (_data.movementStyle == ARCharacter.MovementStyle.Flyer || _data.movementStyle == ARCharacter.MovementStyle.Swimmer))
             {
                 float bank = -h * 18f;
-                Vector3 baseEuler = new Vector3(_data.childXRotation, 0f, bank);
-                _visualChild.localRotation = Quaternion.Slerp(_visualChild.localRotation, Quaternion.Euler(baseEuler), Time.deltaTime * 6f);
+                Vector3 baseEuler = new Vector3(0f, 0f, bank);
+                _innerChild.localRotation = Quaternion.Slerp(_innerChild.localRotation, Quaternion.Euler(baseEuler), Time.deltaTime * 6f);
             }
 
             float normSpd = runSpd > 0.01f ? _currentSpeed / runSpd : 0f;

@@ -170,9 +170,11 @@ namespace ARAdventure
                         if (n.Contains("plane_unnamed") || n.Contains("ground_sg") || n == "plane_0")
                             r.enabled = false;
                     }
-                    // ALWAYS apply child rotation to fix orientation in menu preview
+                    // ── FIX ORIENTATION ──────────────────────────────────
+                    // Clear both root and child(0) import rotations
+                    _bgShowcaseModel.transform.localRotation = Quaternion.identity;
                     if (_bgShowcaseModel.transform.childCount > 0)
-                        _bgShowcaseModel.transform.GetChild(0).localRotation = Quaternion.Euler(ch.childXRotation, 0f, 0f);
+                        _bgShowcaseModel.transform.GetChild(0).localRotation = Quaternion.identity;
 
                     _bgShowcaseModel.transform.localScale = Vector3.one * (ch.modelScale * 7.5f);
                     _bgShowcaseModel.transform.localPosition = new Vector3(0f, 0.15f, 0f);

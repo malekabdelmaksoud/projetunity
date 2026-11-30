@@ -6,7 +6,8 @@ namespace ARAdventure
     {
         private CharacterData _data;
         private CharacterAnimationController _animCtrl;
-        private Transform _visualChild;
+        private Transform _visualChild;    // The visualModel root
+        private Transform _innerChild;     // child(0) inside visualModel - for body roll
 
         private float _arenaRadius = 0.55f;
         private float _baseY;
@@ -25,6 +26,8 @@ namespace ARAdventure
             _data = data;
             _arenaRadius = Mathf.Max(0.25f, arenaRadius);
             _visualChild = visualModel != null ? visualModel.transform : null;
+            _innerChild = (_visualChild != null && _visualChild.childCount > 0)
+                ? _visualChild.GetChild(0) : _visualChild;
 
             _animCtrl = GetComponent<CharacterAnimationController>();
             if (_animCtrl == null) _animCtrl = gameObject.AddComponent<CharacterAnimationController>();
@@ -94,11 +97,11 @@ namespace ARAdventure
 
             transform.localPosition = new Vector3(xz.x, _baseY + hoverBob, xz.y);
 
-            // Body roll on steering
+            // Body roll on steering — apply to inner child (child(0)), keep at identity + tilt only
             _steerTilt = Mathf.Lerp(_steerTilt, -steer * steerFactor * 7f, Time.deltaTime * 8f);
-            if (_visualChild != null && _data != null)
+            if (_innerChild != null)
             {
-                _visualChild.localRotation = Quaternion.Euler(_data.childXRotation, 0f, _steerTilt);
+                _innerChild.localRotation = Quaternion.Euler(0f, 0f, _steerTilt);
             }
 
             float wheelSpin = _forwardSpeed * 1100f;

@@ -116,10 +116,13 @@ namespace ARAdventure
                 StripEmbeddedCamerasAndLights(visualModel);
                 FilterShadowPlanes(visualModel);
 
-                // ALWAYS apply child rotation to override glTFast import rotations
+                // ── FIX ORIENTATION ──────────────────────────────────────────
+                // glTFast already converts mesh vertices to Unity Y-up. The node
+                // transforms from the FBX→glTF pipeline are redundant. Clear them.
+                visualModel.transform.localRotation = Quaternion.identity;
                 if (visualModel.transform.childCount > 0)
                 {
-                    visualModel.transform.GetChild(0).localRotation = Quaternion.Euler(ActiveCharacter.childXRotation, 0f, 0f);
+                    visualModel.transform.GetChild(0).localRotation = Quaternion.identity;
                 }
 
                 // Normalize character size cleanly for the arena

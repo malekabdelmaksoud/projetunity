@@ -25,7 +25,7 @@ MonoBehaviour:
   printedTargetLabel: Target_06_HoverCar
   modelScale: 0.12
   modelYawOffset: 0
-  childXRotation: -90
+  childXRotation: 0
   spawnHeightOffset: 0.025
   movementStyle: 2
   walkSpeed: 0.52
@@ -34,3 +34,4 @@ MonoBehaviour:
   jumpHeight: 0.18
   gravity: -2.2
   rotationSpeed: 10
+

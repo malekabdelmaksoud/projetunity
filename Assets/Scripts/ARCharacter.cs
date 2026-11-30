@@ -74,57 +74,14 @@ public class ARCharacter : MonoBehaviour
         DetermineMovementStyle();
 
         // ── FIX ORIENTATION FOR ALL 12 CHARACTERS ──
-        // glTFast imports Sketchfab GLBs with an internal -90° X rotation on child(0) for most models.
-        // The movement methods override the ROOT rotation to pure Euler(pitch, yaw, roll),
-        // so only the CHILD rotation matters for final orientation.
-        // We must set child(0).localRotation explicitly for EVERY character.
+        // glTFast converts mesh vertex data to Unity's Y-up coordinate system automatically.
+        // But it also preserves the GLB node transforms (root +90°X, child -90°X) which
+        // are from the FBX→glTF conversion pipeline and are NOT needed in Unity.
+        // The movement methods override root rotation to Euler(pitch, yaw, roll),
+        // so we only need to clear child(0) to identity.
         if (transform.childCount > 0)
         {
-            Transform child0 = transform.GetChild(0);
-            switch (characterName)
-            {
-                // ── GROUP A: glTFast leaves child(0) at -90° X (counter-rotation from GLB).
-                //    Clearing to identity makes Y-up mesh appear correctly upright.
-                case "BlueWhale":
-                case "Crocodile":
-                case "Crow":
-                case "PhoenixBird":
-                case "ToonCat":
-                case "Zombie":
-                    child0.localRotation = Quaternion.identity;
-                    break;
-
-                // ── WOLF: needs +90° X because its rig/animation pitches the spine vertically
-                case "Wolf":
-                    child0.localRotation = Quaternion.Euler(90f, 0f, 0f);
-                    break;
-
-                // ── HOVERCAR: Z-up model, rotate -90° X so wheels sit flat
-                case "HoverCar":
-                    child0.localRotation = Quaternion.Euler(-90f, 0f, 0f);
-                    break;
-
-                // ── GROUP B: glTFast leaves child(0) at identity.
-                //    These models' mesh data is Z-up (from FBX origin), so they need -90° X
-                //    to bring the head (Z-axis) to point up (Y-axis).
-                case "CartoonCar":
-                case "SportCar":
-                    child0.localRotation = Quaternion.Euler(-90f, 0f, 0f);
-                    break;
-
-                case "Dragon":
-                    child0.localRotation = Quaternion.Euler(-90f, 0f, 0f);
-                    break;
-
-                case "TRex":
-                    child0.localRotation = Quaternion.Euler(-90f, 0f, 0f);
-                    break;
-
-                // ── DEFAULT: clear any import rotation
-                default:
-                    child0.localRotation = Quaternion.identity;
-                    break;
-            }
+            transform.GetChild(0).localRotation = Quaternion.identity;
         }
 
         // Filter out Sketchfab ground/shadow planes (black squares)
