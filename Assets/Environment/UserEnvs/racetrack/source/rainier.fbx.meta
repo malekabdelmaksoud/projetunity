@@ -1,0 +1,364 @@
+fileFormatVersion: 2
+guid: 1b74fa89f032d244ca557c5a7af986ab
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ColorMaterial_00D79AE5
+    second: {fileID: 2100000, guid: 8dd23d50a4038e74ab86e9ded54c62ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__22756
+    second: {fileID: 2100000, guid: 3cf34a90d1021e947a82b2b310dff2f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__22758
+    second: {fileID: 2100000, guid: d5a502f5b3cffa4468bd15be9f74bb93, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__22820
+    second: {fileID: 2100000, guid: f8adb5a32d082684caac0fc0f8d07181, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__22822
+    second: {fileID: 2100000, guid: a6c3e7ae023d13e4eb1311297598f017, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__22827
+    second: {fileID: 2100000, guid: 4a2fbc5a20c093341a9ede90895b119f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867
+    second: {fileID: 2100000, guid: 95d057d7d102f514ab98a3cacf904d1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.001
+    second: {fileID: 2100000, guid: f20b775724f506b409ad5ca58b5b0f9b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.002
+    second: {fileID: 2100000, guid: 695ef2916f2be0b47ade27805508b114, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.003
+    second: {fileID: 2100000, guid: e5bc5b3854f09e648bbbe68acb723986, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.004
+    second: {fileID: 2100000, guid: f9cd00eb700ac4a4388239fa9e7744aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.005
+    second: {fileID: 2100000, guid: 9e698ec305a0efc4484c4dcb476bf25f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.006
+    second: {fileID: 2100000, guid: 73e7806f40413e94ea95ebd38ac0afe9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.007
+    second: {fileID: 2100000, guid: 9ca73d974dde46847802a5f3da1fd061, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material__8867.008
+    second: {fileID: 2100000, guid: e5faad71b91dba84794e9943216b47b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: alpha
+    second: {fileID: 2100000, guid: 885a434f757f8a64d8ba085329c620aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: alpha.001
+    second: {fileID: 2100000, guid: af37f06d6b1fa1544b3d915319b00b44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: alpha_gl
+    second: {fileID: 2100000, guid: c46bbefe99bc3a44cb4be34410dfb43a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: alpha_gl.001
+    second: {fileID: 2100000, guid: 4c474825bdfa1a3418892332963ff14b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: assets
+    second: {fileID: 2100000, guid: 812b64612c67f8048a895a735c476c35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: assets.001
+    second: {fileID: 2100000, guid: 570f8d331a455f04d9f2c95c6bd6b497, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: assets.002
+    second: {fileID: 2100000, guid: 4b29e504213033e4f92e28d561c95ab5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: assets.003
+    second: {fileID: 2100000, guid: f310c2a678ccea447a94e733c76bc7d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: assets.004
+    second: {fileID: 2100000, guid: ce921dbb321522f47b27ccdca5d0a9af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brick_wall
+    second: {fileID: 2100000, guid: 41ba7968b9ecbe74c8a25e519bdab0ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: buildings3
+    second: {fileID: 2100000, guid: 5d876ec95e686d649878cb2858eefe7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cat_eyes
+    second: {fileID: 2100000, guid: c1015cced62a6d3489bec6c40854ee59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: concrete
+    second: {fileID: 2100000, guid: 820430595902d31448b551fc3548e7c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fence
+    second: {fileID: 2100000, guid: 75d542a3f4e1f834eb98181f69be9935, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mountain_background
+    second: {fileID: 2100000, guid: fefe0dbf84174264c8714f4ac48f0437, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pavement
+    second: {fileID: 2100000, guid: 6fc25916eadd73748888b0591850a877, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pavement02
+    second: {fileID: 2100000, guid: 66bd0e9ae658bc34ea44ed46096bc74b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road
+    second: {fileID: 2100000, guid: f4897485f897f5c41bfd538b141f6470, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road.001
+    second: {fileID: 2100000, guid: 9aa3e43605ab8074d8f5853cd1cc4041, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_bent
+    second: {fileID: 2100000, guid: 73d079f74f2170f4d88cfe1981f1a39f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_bent.001
+    second: {fileID: 2100000, guid: 83c79faf3097c5045a7ea13e163cf383, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_bent.002
+    second: {fileID: 2100000, guid: c3fb40f2c5567fb49a69e8f3aa6d450a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_bent.003
+    second: {fileID: 2100000, guid: ea6696544c1a27444a7a414a74f08e43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_bent.004
+    second: {fileID: 2100000, guid: 102e6c5aac068a94899db30f732f0aaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_clean
+    second: {fileID: 2100000, guid: 7f9eabb113245ba409dcda2252f87a9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_clean.001
+    second: {fileID: 2100000, guid: 64ca8fc8e8ed06c49b1d6fea601c3a9e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_marking
+    second: {fileID: 2100000, guid: 37f2a8e3f1650ee47ba3ed4a67104e1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: road_tracks
+    second: {fileID: 2100000, guid: 882e34d302ef6cf43a1c288e68b5317b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rock02_grass
+    second: {fileID: 2100000, guid: fdcf4832b4a342b44b7b31ab466c1ff6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rock02_rock03
+    second: {fileID: 2100000, guid: 7c381fb21b8fa1844a1bdcad5a19b165, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rock02_soil
+    second: {fileID: 2100000, guid: 7bd8d54ea461dab459a33350fc723db1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rock04_soil
+    second: {fileID: 2100000, guid: a74d635a7173b9c43b531af02c75c565, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signs
+    second: {fileID: 2100000, guid: 87bf3068db2afad4d83460ad505f7da8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signs.001
+    second: {fileID: 2100000, guid: eccfb0dc57349b84d8a20ee033cdd6ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: soil
+    second: {fileID: 2100000, guid: 0f3b78be8e6d93a44979396611697165, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: soil_grass
+    second: {fileID: 2100000, guid: f861b5ac85b812f4f9b937309ca437f7, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
