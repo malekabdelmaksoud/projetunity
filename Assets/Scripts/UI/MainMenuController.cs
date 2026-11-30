@@ -22,6 +22,7 @@ namespace ARAdventure
         public TMP_Text currentSelectionSummary;
         public Transform menuBgCamera;
         public Transform menuBgStage;
+        public MenuAnimator menuAnimator;
 
         [Header("Settings Controls")]
         public Slider masterVolumeSlider;
@@ -54,15 +55,18 @@ namespace ARAdventure
 
         private void Update()
         {
+            // Gentle camera drift for cinematic feel
             if (menuBgCamera != null)
             {
                 float t = Time.unscaledTime * 0.35f;
-                menuBgCamera.position = _camBasePos + new Vector3(Mathf.Sin(t) * 0.35f, Mathf.Cos(t * 0.7f) * 0.12f, 0f);
+                menuBgCamera.position = _camBasePos + new Vector3(Mathf.Sin(t) * 0.25f, Mathf.Cos(t * 0.6f) * 0.08f, 0f);
                 menuBgCamera.LookAt(new Vector3(0f, 0.8f, 0f));
             }
-            if (_bgShowcaseModel != null && homePanel != null && homePanel.activeSelf)
+            // Character preview rotation handled by MenuAnimator if present;
+            // fall back to simple rotation if MenuAnimator is not assigned.
+            if (menuAnimator == null && _bgShowcaseModel != null && homePanel != null && homePanel.activeSelf)
             {
-                _bgShowcaseModel.transform.Rotate(Vector3.up, 18f * Time.unscaledDeltaTime, Space.World);
+                _bgShowcaseModel.transform.Rotate(Vector3.up, 20f * Time.unscaledDeltaTime, Space.World);
             }
         }
 
@@ -166,14 +170,26 @@ namespace ARAdventure
                         if (n.Contains("plane_unnamed") || n.Contains("ground_sg") || n == "plane_0")
                             r.enabled = false;
                     }
-                    if (Mathf.Abs(ch.childXRotation) > 0.1f && _bgShowcaseModel.transform.childCount > 0)
+                    // ALWAYS apply child rotation to fix orientation in menu preview
+                    if (_bgShowcaseModel.transform.childCount > 0)
                         _bgShowcaseModel.transform.GetChild(0).localRotation = Quaternion.Euler(ch.childXRotation, 0f, 0f);
 
                     _bgShowcaseModel.transform.localScale = Vector3.one * (ch.modelScale * 7.5f);
-                    _bgShowcaseModel.transform.localPosition = new Vector3(1.6f, 0.25f, 0f);
+                    _bgShowcaseModel.transform.localPosition = new Vector3(0f, 0.15f, 0f);
                     var anim = _bgShowcaseModel.GetComponentInChildren<Animator>();
                     if (anim == null) anim = _bgShowcaseModel.AddComponent<Animator>();
                     if (ch.animatorController != null) anim.runtimeAnimatorController = ch.animatorController;
+
+                    // Add procedural audio for the character preview
+                    var audio = _bgShowcaseModel.GetComponent<CharacterProceduralAudio>() ??
+                                _bgShowcaseModel.AddComponent<CharacterProceduralAudio>();
+                    audio.characterId = ch.characterId;
+                    audio.volume = 0.5f;
+                    audio.spatialBlend = 0f;  // 2D - always audible in menu
+
+                    // Tell the MenuAnimator about the new preview
+                    if (menuAnimator != null)
+                        menuAnimator.SetCharacterPreview(_bgShowcaseModel.transform);
                 }
             }
         }

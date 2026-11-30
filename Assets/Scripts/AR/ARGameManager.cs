@@ -116,7 +116,8 @@ namespace ARAdventure
                 StripEmbeddedCamerasAndLights(visualModel);
                 FilterShadowPlanes(visualModel);
 
-                if (Mathf.Abs(ActiveCharacter.childXRotation) > 0.1f && visualModel.transform.childCount > 0)
+                // ALWAYS apply child rotation to override glTFast import rotations
+                if (visualModel.transform.childCount > 0)
                 {
                     visualModel.transform.GetChild(0).localRotation = Quaternion.Euler(ActiveCharacter.childXRotation, 0f, 0f);
                 }

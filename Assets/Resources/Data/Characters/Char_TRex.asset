@@ -25,7 +25,7 @@ MonoBehaviour:
   printedTargetLabel: Target_09_TRex
   modelScale: 0.12
   modelYawOffset: 0
-  childXRotation: 0
+  childXRotation: -90
   spawnHeightOffset: 0.02
   movementStyle: 0
   walkSpeed: 0.36
