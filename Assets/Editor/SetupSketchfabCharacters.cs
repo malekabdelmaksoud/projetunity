@@ -367,19 +367,32 @@ public static class SetupSketchfabCharacters
         EnsureFbxEnvTextures("Assets/Environment/UserEnvs/swamp/source/Swamp.fbx", "Assets/Environment/UserEnvs/swamp/textures");
         EnsureFbxEnvTextures("Assets/Environment/UserEnvs/racetrack/source/rainier.fbx", "Assets/Environment/UserEnvs/racetrack/textures");
 
-        string modelPath = charName switch
+        string modelPath;
+        switch (charName)
         {
-            "BlueWhale"   => "Assets/Environment/Sketchfab/Real_Ocean.glb",
-            "Crocodile"   => "Assets/Environment/UserEnvs/swamp/source/Swamp.fbx",
-            "PhoenixBird" => "Assets/Environment/UserEnvs/erupting_volcano.glb",
-            "Dragon"      => "Assets/Environment/UserEnvs/erupting_volcano.glb",
-            "Zombie"      => "Assets/Environment/UserEnvs/graveyard/source/graveyard3.fbx",
-            "Crow"        => "Assets/Environment/UserEnvs/graveyard/source/graveyard3.fbx",
-            "SportCar"    => "Assets/Environment/UserEnvs/racetrack/source/rainier.fbx",
-            "CartoonCar"  => "Assets/Environment/UserEnvs/racetrack/source/rainier.fbx",
-            "HoverCar"    => "Assets/Environment/UserEnvs/racetrack/source/rainier.fbx",
-            _             => "Assets/Environment/Sketchfab/Real_Forest.glb"
-        };
+            case "BlueWhale":
+                modelPath = "Assets/Environment/Sketchfab/Real_Ocean.glb";
+                break;
+            case "Crocodile":
+                modelPath = "Assets/Environment/UserEnvs/swamp/source/Swamp.fbx";
+                break;
+            case "PhoenixBird":
+            case "Dragon":
+                modelPath = "Assets/Environment/UserEnvs/erupting_volcano.glb";
+                break;
+            case "Zombie":
+            case "Crow":
+                modelPath = "Assets/Environment/UserEnvs/graveyard/source/graveyard3.fbx";
+                break;
+            case "SportCar":
+            case "CartoonCar":
+            case "HoverCar":
+                modelPath = "Assets/Environment/UserEnvs/racetrack/source/rainier.fbx";
+                break;
+            default:
+                modelPath = "Assets/Environment/Sketchfab/Real_Forest.glb";
+                break;
+        }
 
         // Place environment slightly lower and behind so character stands clearly ON TOP and IN FRONT
         PlaceSketchfabProp(modelPath, parent, new Vector3(0f, -0.06f, 0.14f), 0.90f, 0f);
